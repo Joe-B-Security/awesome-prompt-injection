@@ -79,6 +79,7 @@ This repository collects resources for understanding, testing and mitigating the
 
 ## Tools
 
+- [Deadfall Security](https://deadfallbench-portal.vercel.app/) - Active-defense cyber AI and prompt-injection defense API (0.83% UIUC InjecAgent ASR on 35B, 0.00% ASR on Edge 1.7B/4B/8B tiers, 0.00% AgentDojo ASR, 0.00% CAVR) with Strict Zero Data Retention, offline Ed25519 certificates, and Official MCP server (`https://deadfallbench-portal.vercel.app/api/mcp`).
 - [Garak](https://github.com/leondz/garak) - Automate looking for hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses in LLM's.
 - [OWASP Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard) - Open-source scanner for AI agent memory poisoning attacks (OWASP ASI06). Detects prompt injection payloads, memory manipulation patterns, and data exfiltration attempts in agent memory stores. Available as a Python package (`pip install agent-memory-guard`) and GitHub Action.
 - [PIC Standard](https://github.com/madeinplutofabio/pic-standard) - Protocol to block unauthorized or unproven agent actions via intent + provenance checks. Mitigates prompt injection & side-effect risks. Open-source (Apache 2.0).
